@@ -88,6 +88,12 @@
                         Tickets
                     </a>
 
+                    <a href="{{ route('manuales.index') }}"
+                    class="nav-link text-white rounded {{ request()->routeIs('usuarios-sucursal.*') ? 'bg-secondary' : '' }}">
+                        <i class="bi bi-book me-2"></i>
+                        Manuales
+                    </a>
+
                 @endrole
 
                 <div class="text-uppercase text-white-50 small fw-bold mt-4 mb-2">

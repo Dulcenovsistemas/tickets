@@ -14,6 +14,7 @@ class RoleSeeder extends Seeder
             'sucursal',
             'redes',
             'supervisor',
+            'gestor_manuales',
         ];
 
         foreach ($roles as $rol) {

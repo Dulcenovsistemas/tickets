@@ -164,6 +164,23 @@
             </a>
         </div>
 
+        <div class="col-md-4">
+            <a href="{{ route('manuales.index') }}"
+            class="module-card">
+                <div class="module-icon">
+                    <i class="bi bi-receipt"></i>
+                </div>
+
+                <h5>Manuales</h5>
+
+                <p>
+                    Consulta e ingreso de documentos 
+                </p>
+
+                <span>Administrar <i class="bi bi-arrow-right"></i></span>
+            </a>
+        </div>
+
     </div>
 
 </div>

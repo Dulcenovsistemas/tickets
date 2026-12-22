@@ -86,4 +86,11 @@ class User extends Authenticatable
         )->withTimestamps();
     }
 
+
+    public function manuales()
+    {
+        return $this->hasMany(Manual::class, 'usuario_id');
+    } 
+
+
 }
