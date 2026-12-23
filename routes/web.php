@@ -9,6 +9,7 @@ use App\Http\Controllers\Admin\UsuarioSucursalController;
 use App\Http\Controllers\TicketController;
 use App\Http\Controllers\ManualController;
 use App\Http\Controllers\CategoriaManualController;
+use App\Http\Controllers\Admin\GestorManualesController;
 
 
 
@@ -45,6 +46,10 @@ Route::middleware(['auth', 'role:admin'])->group(function () {
 
     Route::resource('usuarios-sucursal', UsuarioSucursalController::class)
         ->parameters(['usuarios-sucursal' => 'usuarioSucursal'])
+        ->except(['show', 'destroy']);
+
+    Route::resource('gestores-manuales', GestorManualesController::class)
+        ->parameters(['gestores-manuales' => 'gestor'])
         ->except(['show', 'destroy']);
 
 

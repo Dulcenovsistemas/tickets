@@ -269,7 +269,8 @@
                         <textarea name="descripcion"
                                   class="form-control"
                                   rows="3"
-                                  placeholder="Descripción de la categoría"></textarea>
+                                  placeholder="Descripción de la categoría">
+                        </textarea>
                     </div>
 
                 </div>
