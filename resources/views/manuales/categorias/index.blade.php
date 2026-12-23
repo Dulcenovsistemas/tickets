@@ -165,7 +165,9 @@
 </div>
 
 
-<!-- Modal editar categoría -->
+                        
+                    @foreach($categorias as $categoria)
+                        <!-- Modal editar categoría -->
                             <div class="modal fade"
                                  id="editarCategoria{{ $categoria->id }}"
                                  tabindex="-1">
@@ -231,6 +233,8 @@
                                     </div>
                                 </div>
                             </div>
+
+                        @endforeach
 
 <!-- Modal nueva categoría -->
 <div class="modal fade" id="modalCategoria" tabindex="-1">
